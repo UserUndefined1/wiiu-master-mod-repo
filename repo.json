@@ -1,9 +1,9 @@
 {
   "formatVersion": 1,
   "name": "Wii U Master Mod Repo",
-  "description": "Starter catalog linking to game indexes maintained by Jdiller-86 (Wii U CoffeeShop Picks). Downloads are provided by their existing hosts.",
+  "description": "Wii U game mods indexed from Jdiller-86’s Wii U CoffeeShop Picks and DracoNinja’s CoffeeShop Repo. Downloads remain with their existing hosts.",
   "author": "UserUndefined1",
-  "version": "1",
+  "version": "2",
   "games": [
     {
       "id": "mario-kart-8",
@@ -27,7 +27,7 @@
     },
     {
       "id": "super-mario-maker",
-      "path": "https://raw.githubusercontent.com/Jdiller-86/wiiu-coffeeshop-mod-repo/main/games/super-mario-maker/game.json"
+      "path": "super-mario-maker.json"
     },
     {
       "id": "wind-waker-hd",
@@ -36,6 +36,12 @@
     {
       "id": "twilight-princess-hd",
       "path": "https://raw.githubusercontent.com/Jdiller-86/wiiu-coffeeshop-mod-repo/main/games/twilight-princess-hd/game.json"
+    },
+    {
+      "path": "https://raw.githubusercontent.com/DracoNinja801/DracoNinja-s-CoffeeShop-Repo/main/games/nintendo-land/game.json"
+    },
+    {
+      "path": "https://raw.githubusercontent.com/DracoNinja801/DracoNinja-s-CoffeeShop-Repo/main/games/pikmin-3/game.json"
     }
   ]
 }
