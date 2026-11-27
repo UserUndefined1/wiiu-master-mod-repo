@@ -1,0 +1,41 @@
+{
+  "formatVersion": 1,
+  "name": "Wii U Master Mod Repo",
+  "description": "Starter catalog linking to game indexes maintained by Jdiller-86 (Wii U CoffeeShop Picks). Downloads are provided by their existing hosts.",
+  "author": "UserUndefined1",
+  "version": "1",
+  "games": [
+    {
+      "id": "mario-kart-8",
+      "path": "https://raw.githubusercontent.com/Jdiller-86/wiiu-coffeeshop-mod-repo/main/games/mario-kart-8/game.json"
+    },
+    {
+      "id": "splatoon",
+      "path": "https://raw.githubusercontent.com/Jdiller-86/wiiu-coffeeshop-mod-repo/main/games/splatoon/game.json"
+    },
+    {
+      "id": "new-super-mario-bros-u",
+      "path": "https://raw.githubusercontent.com/Jdiller-86/wiiu-coffeeshop-mod-repo/main/games/new-super-mario-bros-u/game.json"
+    },
+    {
+      "id": "super-mario-3d-world",
+      "path": "https://raw.githubusercontent.com/Jdiller-86/wiiu-coffeeshop-mod-repo/main/games/super-mario-3d-world/game.json"
+    },
+    {
+      "id": "breath-of-the-wild",
+      "path": "https://raw.githubusercontent.com/Jdiller-86/wiiu-coffeeshop-mod-repo/main/games/breath-of-the-wild/game.json"
+    },
+    {
+      "id": "super-mario-maker",
+      "path": "https://raw.githubusercontent.com/Jdiller-86/wiiu-coffeeshop-mod-repo/main/games/super-mario-maker/game.json"
+    },
+    {
+      "id": "wind-waker-hd",
+      "path": "https://raw.githubusercontent.com/Jdiller-86/wiiu-coffeeshop-mod-repo/main/games/wind-waker-hd/game.json"
+    },
+    {
+      "id": "twilight-princess-hd",
+      "path": "https://raw.githubusercontent.com/Jdiller-86/wiiu-coffeeshop-mod-repo/main/games/twilight-princess-hd/game.json"
+    }
+  ]
+}
